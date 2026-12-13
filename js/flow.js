@@ -10,7 +10,7 @@
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Ventana geográfica (equirectangular, tipo "cover")
-  var VIEW = { lon0: -135, lon1: 45, lat0: -35, lat1: 42 };
+  var VIEW = window.__VIEW || { lon0: -147.5, lon1: 107.5, lat0: -62, lat1: 70 };
   var W, H, dpr, s, ox, oy, world = null, parts = [], t = 0, raf;
   var mouse = { x: -9999, y: -9999, vx: 0, vy: 0 };
 
@@ -50,6 +50,22 @@
     [1.00, [205, 112, 45, 0.88]]
   ], 48);
 
+  // SST fría (lengua fría del Pacífico ecuatorial): azul profundo → cian → casi blanco
+  var SST = lut([
+    [0.00, [80, 140, 235, 0.45]],
+    [0.50, [60, 185, 250, 0.75]],
+    [1.00, [190, 240, 255, 0.95]]
+  ], 48);
+  // Máscara de la lengua fría: ancha frente a Perú/Ecuador, se adelgaza hacia el oeste
+  function tongue(lon, lat) {
+    if (lon < -178 || lon > -76) return 0;
+    var f = Math.max(0, Math.min(1, (lon + 178) / 98));          // 0 al oeste, 1 junto a la costa
+    var c = Math.exp(-Math.pow((lat + 1 + 2 * f) / (1.6 + 4.5 * f), 2));
+    var coast = Math.exp(-Math.pow((lon + 79 + 0.12 * (lat + 10)) / 3.5, 2)) * (lat < 0 && lat > -18 ? 1 : 0);
+    var edge = Math.min(1, (lon + 178) / 18, (-76 - lon) / 3);
+    return Math.max(c, coast * 0.9) * edge;
+  }
+
   function toPx(lon, lat) { return [ox + (lon - VIEW.lon0) * s, oy + (VIEW.lat1 - lat) * s]; }
   function toGeo(x, y) { return [VIEW.lon0 + (x - ox) / s, VIEW.lat1 - (y - oy) / s]; }
 
@@ -84,10 +100,22 @@
     if (!world) return;
     mctx.beginPath();
     world.land.forEach(function (r) { path(mctx, r, true); });
-    mctx.fillStyle = 'rgba(120,150,215,0.07)'; mctx.fill();
+    mctx.fillStyle = 'rgba(120,150,215,0.11)'; mctx.fill();
     mctx.beginPath();
     world.borders.forEach(function (l) { path(mctx, l, false); });
-    mctx.strokeStyle = 'rgba(175,195,235,0.22)'; mctx.lineWidth = 0.7; mctx.stroke();
+    mctx.strokeStyle = 'rgba(185,205,240,0.40)'; mctx.lineWidth = 0.75; mctx.stroke();
+    // lengua fría: halo suave (rejilla de 0.5° escalada con suavizado)
+    var gw = 208, gh = 48, off = document.createElement('canvas');
+    off.width = gw; off.height = gh;
+    var oc = off.getContext('2d'), img = oc.createImageData(gw, gh);
+    for (var j = 0; j < gh; j++) for (var i = 0; i < gw; i++) {
+      var k = tongue(-180 + i * 0.5 + 0.25, 8 - j * 0.5 - 0.25), o = (j * gw + i) * 4;
+      img.data[o] = 56; img.data[o + 1] = 175; img.data[o + 2] = 250; img.data[o + 3] = 255 * 0.26 * k;
+    }
+    oc.putImageData(img, 0, 0);
+    var g0 = toPx(-180, 8), g1 = toPx(-76, -16);
+    mctx.imageSmoothingEnabled = true;
+    mctx.drawImage(off, g0[0], g0[1], g1[0] - g0[0], g1[1] - g0[1]);
     // ecuador y trópicos
     [[0, 0.20], [23.44, 0.08], [-23.44, 0.08]].forEach(function (g) {
       var a = toPx(-180, g[0]), b = toPx(180, g[0]);
@@ -162,7 +190,8 @@
       }
       // color: IR al norte, AOD en el ecuador y al sur (franja de mezcla 3–9°N)
       var ir = p.lat > 3 + p.mix * 6;
-      ctx.strokeStyle = ir ? BT[(w[2] * 47) | 0] : AOD[(w[3] * 47) | 0];
+      var ct = ir ? 0 : tongue(p.lon, p.lat);
+      ctx.strokeStyle = ir ? BT[(w[2] * 47) | 0] : (ct > 0.15 + p.mix * 0.3 ? SST[(ct * 47) | 0] : AOD[(w[3] * 47) | 0]);
       p.lon += du; p.lat += dv;
       var b = toPx(p.lon, p.lat);
       ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke();
