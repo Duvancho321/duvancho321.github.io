@@ -1,281 +1,890 @@
 {
   "name": "Duvan Nieves",
   "tagline": {
-    "es": "Ingeniero ambiental · Ciencia de datos atmosférica e hidrometeorológica",
-    "en": "Environmental engineer · Atmospheric & hydrometeorological data science"
+    "es": "Ingeniero ambiental · Estudiante de Maestría en Ingeniería – Recursos Hidráulicos",
+    "en": "Environmental engineer · MSc student in Engineering – Hydraulic Resources"
   },
   "roles": {
-    "es": ["Meteorología", "Machine Learning", "Calidad del aire"],
-    "en": ["Meteorology", "Machine Learning", "Air quality"]
+    "es": [
+      "Ciclones tropicales",
+      "IA para ciencias atmosféricas",
+      "Calidad del aire en valles andinos",
+      "Hidrometeorología"
+    ],
+    "en": [
+      "Tropical cyclones",
+      "AI for atmospheric sciences",
+      "Air quality in Andean valleys",
+      "Hydrometeorology"
+    ]
   },
   "links": [
-    {"label": "GitHub", "url": "https://github.com/Duvancho321"},
-    {"label": "ORCID", "url": "https://orcid.org/0000-0002-1002-7800"},
-    {"label": "LinkedIn", "url": "https://www.linkedin.com/in/duvannieves/"},
-    {"label": "Bluesky", "url": "https://bsky.app/profile/dunieves.bsky.social"},
-    {"label": "My-4Cast", "url": "https://weather.dnieves.stream"}
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Duvancho321",
+      "icon": "assets/icons/github.png"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0002-1002-7800",
+      "icon": "assets/icons/orcid.png"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/duvannieves/",
+      "icon": "assets/icons/linkedin.png"
+    },
+    {
+      "label": "Bluesky",
+      "url": "https://bsky.app/profile/dunieves.bsky.social",
+      "icon": "assets/icons/bluesky.png"
+    },
+    {
+      "label": "My-4Cast",
+      "url": "https://weather.dnieves.stream",
+      "icon": "assets/icons/my4cast.png"
+    }
   ],
   "about": {
     "es": [
       "Trabajo donde se cruzan la ciencia atmosférica, la hidrología y el machine learning con la operación: pronósticos que tienen que correr todos los días, con datos reales, para personas que toman decisiones con ellos.",
-      "Pasé más de cinco años en el Sistema de Alerta Temprana de Medellín (SIATA), trabajando en pronóstico de PM2.5, datos hidrometeorológicos y una red ciudadana de sensores de bajo costo. En paralelo desarrollé modelos de pronóstico de caudales para la operación de embalses.",
+      "Pasé más de cinco años en el Sistema de Alerta Temprana de Medellín (SIATA). Los primeros dos los dediqué a la calidad de los datos: revisión de la información de las estaciones meteorológicas, automatizaciones y dashboards de seguimiento. Después pasé a calidad del aire, donde seguí automatizando procesos y construyendo dashboards, y trabajé en el pronóstico de PM2.5 y en la red de sensores de bajo costo Ciudadanos Científicos. En paralelo desarrollé modelos de pronóstico de caudales para la operación de embalses.",
       "Actualmente busco oportunidades de investigación financiadas, becas y colaboraciones en meteorología, hidrometeorología y calidad del aire."
     ],
     "en": [
       "I work where atmospheric science, hydrology and machine learning meet operations: forecasts that have to run every day, on real data, for people who make decisions with them.",
-      "I spent more than five years at Medellín's Early Warning System (SIATA), working on PM2.5 forecasting, hydrometeorological data and a citizen network of low-cost sensors. In parallel I developed streamflow forecasting models for reservoir operations.",
+      "I spent more than five years at Medellín's Early Warning System (SIATA). The first two were devoted to data quality: reviewing weather station data, building automations and monitoring dashboards. I then moved to air quality, where I kept automating workflows and building dashboards, and worked on PM2.5 forecasting and the Ciudadanos Científicos low-cost sensor network. In parallel I developed streamflow forecasting models for reservoir operations.",
       "I am currently looking for funded research opportunities, scholarships and collaborations in meteorology, hydrometeorology and air quality."
     ]
   },
   "research": [
     {
-      "title": {"es": "Meteorología tropical e intensificación rápida", "en": "Tropical meteorology & rapid intensification"},
+      "title": {
+        "es": "Meteorología tropical e intensificación rápida",
+        "en": "Tropical meteorology & rapid intensification"
+      },
       "points": {
-        "es": ["Intensificación rápida de ciclones tropicales y su predictibilidad.", "Estructura convectiva y asimetría con imágenes infrarrojas de satélite.", "Representaciones con deep learning (autoencoders, encoder–decoder) de imágenes satelitales."],
-        "en": ["Rapid intensification of tropical cyclones and its predictability.", "Convective structure and asymmetry from infrared satellite imagery.", "Deep learning representations (autoencoders, encoder–decoder) of satellite imagery."]
+        "es": [
+          "Intensificación rápida de ciclones tropicales y su predictibilidad.",
+          "Estructura convectiva y asimetría con imágenes infrarrojas de satélite.",
+          "Representaciones con deep learning (autoencoders, encoder–decoder) de imágenes satelitales."
+        ],
+        "en": [
+          "Rapid intensification of tropical cyclones and its predictability.",
+          "Convective structure and asymmetry from infrared satellite imagery.",
+          "Deep learning representations (autoencoders, encoder–decoder) of satellite imagery."
+        ]
       }
     },
     {
-      "title": {"es": "Pronóstico de calidad del aire", "en": "Air quality forecasting"},
+      "title": {
+        "es": "Pronóstico de calidad del aire",
+        "en": "Air quality forecasting"
+      },
       "points": {
-        "es": ["Pronóstico operativo de PM2.5 con modelos estadísticos y de ML.", "Combinación de modelos regionales (WRF), globales (CAMS) y observaciones.", "Heterogeneidad espacial de los predictores en terreno complejo.", "Calibración de redes de sensores de bajo costo y fuentes de carbono negro."],
-        "en": ["Operational PM2.5 forecasting with statistical and machine learning models.", "Combining regional (WRF) and global (CAMS) model outputs with ground observations.", "Spatial heterogeneity of predictor importance in complex terrain.", "Low-cost sensor calibration and black carbon source analysis."]
+        "es": [
+          "Pronóstico operativo de PM2.5 con modelos estadísticos y de ML.",
+          "Combinación de modelos regionales (WRF), globales (CAMS) y observaciones.",
+          "Heterogeneidad espacial de los predictores en terreno complejo.",
+          "Calibración de redes de sensores de bajo costo y fuentes de carbono negro."
+        ],
+        "en": [
+          "Operational PM2.5 forecasting with statistical and machine learning models.",
+          "Combining regional (WRF) and global (CAMS) model outputs with ground observations.",
+          "Spatial heterogeneity of predictor importance in complex terrain.",
+          "Low-cost sensor calibration and black carbon source analysis."
+        ]
       }
     },
     {
-      "title": {"es": "Hidrometeorología y caudales", "en": "Hydrometeorology & streamflow"},
+      "title": {
+        "es": "Hidrometeorología y caudales",
+        "en": "Hydrometeorology & streamflow"
+      },
       "points": {
-        "es": ["Pronóstico de caudales diario, intraestacional y de largo plazo.", "Selección de predictores e interpretabilidad (SHAP).", "Teleconexiones ENSO y variabilidad hidroclimática."],
-        "en": ["Daily to intraseasonal and long-term streamflow forecasting.", "Predictor selection and interpretability (SHAP).", "ENSO teleconnections and hydroclimatic variability."]
+        "es": [
+          "Pronóstico de caudales diario, intraestacional y de largo plazo.",
+          "Selección de predictores e interpretabilidad (SHAP).",
+          "Teleconexiones ENSO y variabilidad hidroclimática."
+        ],
+        "en": [
+          "Daily to intraseasonal and long-term streamflow forecasting.",
+          "Predictor selection and interpretability (SHAP).",
+          "ENSO teleconnections and hydroclimatic variability."
+        ]
       }
     },
     {
-      "title": {"es": "Métodos transversales", "en": "Methods"},
+      "title": {
+        "es": "Métodos transversales",
+        "en": "Methods"
+      },
       "points": {
-        "es": ["Sensoría remota multiplataforma (GOES, Himawari, GPM).", "Predicción numérica y basada en IA; ensambles multimodelo.", "Espectral, EOF/PCA y estadística de extremos."],
-        "en": ["Multi-platform remote sensing (GOES, Himawari, GPM).", "Numerical and AI-based weather prediction; multi-model ensembles.", "Spectral analysis, EOF/PCA and extreme-value statistics."]
+        "es": [
+          "Información satelital multiplataforma (GOES, Himawari, GPM).",
+          "Predicción numérica y basada en IA; ensambles multimodelo.",
+          "Métodos espectrales, EOF/PCA y análisis de eventos extremos bajo escenarios de cambio climático."
+        ],
+        "en": [
+          "Multi-platform satellite information (GOES, Himawari, GPM).",
+          "Numerical and AI-based weather prediction; multi-model ensembles.",
+          "Spectral methods, EOF/PCA and analysis of extreme events under climate change scenarios."
+        ]
       }
     }
   ],
   "current": [
     {
-      "title": {"es": "Investigación de maestría (en curso)", "en": "MSc research (in progress)"},
+      "title": {
+        "es": "Investigación de maestría (en curso)",
+        "en": "MSc research (in progress)"
+      },
       "text": {
         "es": "Intensificación rápida de ciclones tropicales con arquitecturas encoder–decoder sobre imágenes GOES-16/17 y Himawari-8, bajo la dirección de Carlos D. Hoyos. Se apoya en un pipeline que integra SHIPS e IBTrACS y clasifica eventos en ventanas de 12 h y 24 h.",
         "en": "Tropical cyclone rapid intensification using encoder–decoder architectures on GOES-16/17 and Himawari-8 imagery, advised by Carlos D. Hoyos. It builds on a pipeline that integrates SHIPS and IBTrACS and classifies events over 12 h and 24 h windows."
-      }
+      },
+      "links": [
+        {
+          "label": "Carlos D. Hoyos · GitHub",
+          "url": "https://github.com/carlosdhoyos"
+        }
+      ]
     },
     {
-      "title": {"es": "My-4Cast", "en": "My-4Cast"},
+      "title": {
+        "es": "My-4Cast",
+        "en": "My-4Cast"
+      },
       "text": {
         "es": "Sistema independiente de pronóstico multimodelo para Colombia, con mapa web y API.",
         "en": "An independent multi-model weather forecasting system for Colombia, with a web map and an API."
-      }
+      },
+      "links": [
+        {
+          "label": "Web",
+          "url": "https://weather.dnieves.stream"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Duvancho321/My-4Cast"
+        }
+      ]
     }
   ],
   "publications": [
-    {"year": 2025, "date": "Dec 2025", "topic": "air", "type": "poster", "title": "Spatial Heterogeneity in PM2.5 Predictor Importance: ML Optimization in Complex Terrain", "venue": "AGU25 Annual Meeting"},
-    {"year": 2025, "date": "Nov 2025", "topic": "air", "type": "talk", "title": "Heterogeneidad espacial en predictores de PM2.5 en terrenos complejos: un modelo para el Valle de Aburrá", "venue": "II Simposio RedCA – AtmosCol"},
-    {"year": 2025, "date": "Sep 2025", "topic": "air", "type": "poster", "title": "Spatial Heterogeneity in Predictors Importance for PM2.5 Forecasting: Physical Process Understanding and Model Optimization in Complex Terrain", "venue": "IGAC-iCACGP Early Career Online Conference"},
-    {"year": 2025, "date": "May 2025", "topic": "air", "type": "contribution", "title": "Strengthening air quality modeling in the Aburrá Valley: Progress since the SIATA project", "venue": "X CASAP"},
-    {"year": 2025, "date": "Jan 2025", "topic": "tropical", "type": "poster", "title": "Characterizing Asymmetric Convection in Rapidly vs. Non-Rapidly Intensifying Tropical Cyclones Using IR Imagery: An Emphasis on Predictability", "venue": "105th AMS Annual Meeting", "url": "https://ams.confex.com/ams/105ANNUAL/meetingapp.cgi/Paper/450758"},
-    {"year": 2025, "date": "Jan 2025", "topic": "air", "type": "talk", "title": "Enhancing PM2.5 Forecasts with Machine Learning: Comparative Analysis of Global and Regional Models Integrated with Low-Cost Sensor Networks", "venue": "105th AMS Annual Meeting", "url": "https://ams.confex.com/ams/105ANNUAL/meetingapp.cgi/Paper/450817"},
-    {"year": 2024, "date": "Oct 2024", "topic": "tropical", "type": "talk", "title": "Dinámica de estructuras convectivas en ciclones tropicales: estudio multidimensional de casos de intensificación rápida y no rápida con imágenes infrarrojas de alta resolución", "venue": "II Congreso Internacional de Variabilidad y Cambio Climático", "url": "https://duvancho321.github.io/presentaciones/UNAL/CIVCC_DuvanNieves_Final.pdf"},
-    {"year": 2024, "date": "Mar 2024", "topic": "air", "type": "abstract", "title": "Forecasting PM2.5 concentrations using machine learning approaches: added value of low-cost monitoring and regional modeling", "venue": "EGU24", "url": "https://doi.org/10.5194/egusphere-egu24-1214"},
-    {"year": 2022, "date": "Oct 2022", "topic": "other", "type": "talk", "title": "Sensitivity to mercury and environmental level of eutrophication in freshwater macroinvertebrates", "venue": "I CICBA"},
-    {"year": 2022, "date": "Oct 2022", "topic": "other", "type": "contribution", "title": "Sensitivity to copper in BMWP macroinvertebrates", "venue": "I CICBA"},
-    {"year": 2021, "date": "2021", "topic": "air", "type": "paper", "title": "Calibration of Low-Cost Sensor for Particulate Matter in an urban area of the Aburrá Valley", "venue": "CASAP 2021, IEEE", "url": "https://doi.org/10.1109/CASAP54985.2021.9703400"},
-    {"year": 2019, "date": "Nov 2019", "topic": "other", "type": "contribution", "title": "Deserción estudiantil UNAL Medellín: análisis con R", "venue": "RDay Medellín"}
+    {
+      "year": 2025,
+      "date": "Dec 2025",
+      "topic": "air",
+      "type": "poster",
+      "title": "Spatial Heterogeneity in PM2.5 Predictor Importance: ML Optimization in Complex Terrain",
+      "venue": "AGU25 Annual Meeting"
+    },
+    {
+      "year": 2025,
+      "date": "Nov 2025",
+      "topic": "air",
+      "type": "talk",
+      "title": "Heterogeneidad espacial en predictores de PM2.5 en terrenos complejos: un modelo para el Valle de Aburrá",
+      "venue": "II Simposio RedCA – AtmosCol"
+    },
+    {
+      "year": 2025,
+      "date": "Sep 2025",
+      "topic": "air",
+      "type": "poster",
+      "title": "Spatial Heterogeneity in Predictors Importance for PM2.5 Forecasting: Physical Process Understanding and Model Optimization in Complex Terrain",
+      "venue": "IGAC-iCACGP Early Career Online Conference"
+    },
+    {
+      "year": 2025,
+      "date": "May 2025",
+      "topic": "air",
+      "type": "contribution",
+      "title": "Strengthening air quality modeling in the Aburrá Valley: Progress since the SIATA project",
+      "venue": "X CASAP"
+    },
+    {
+      "year": 2025,
+      "date": "Jan 2025",
+      "topic": "tropical",
+      "type": "poster",
+      "title": "Characterizing Asymmetric Convection in Rapidly vs. Non-Rapidly Intensifying Tropical Cyclones Using IR Imagery: An Emphasis on Predictability",
+      "venue": "105th AMS Annual Meeting",
+      "url": "https://ams.confex.com/ams/105ANNUAL/meetingapp.cgi/Paper/450758"
+    },
+    {
+      "year": 2025,
+      "date": "Jan 2025",
+      "topic": "air",
+      "type": "talk",
+      "title": "Enhancing PM2.5 Forecasts with Machine Learning: Comparative Analysis of Global and Regional Models Integrated with Low-Cost Sensor Networks",
+      "venue": "105th AMS Annual Meeting",
+      "url": "https://ams.confex.com/ams/105ANNUAL/meetingapp.cgi/Paper/450817"
+    },
+    {
+      "year": 2024,
+      "date": "Oct 2024",
+      "topic": "tropical",
+      "type": "talk",
+      "title": "Dinámica de estructuras convectivas en ciclones tropicales: estudio multidimensional de casos de intensificación rápida y no rápida con imágenes infrarrojas de alta resolución",
+      "venue": "II Congreso Internacional de Variabilidad y Cambio Climático",
+      "url": "https://duvancho321.github.io/presentaciones/UNAL/CIVCC_DuvanNieves_Final.pdf"
+    },
+    {
+      "year": 2024,
+      "date": "Mar 2024",
+      "topic": "air",
+      "type": "abstract",
+      "title": "Forecasting PM2.5 concentrations using machine learning approaches: added value of low-cost monitoring and regional modeling",
+      "venue": "EGU24",
+      "url": "https://doi.org/10.5194/egusphere-egu24-1214"
+    },
+    {
+      "year": 2022,
+      "date": "Oct 2022",
+      "topic": "other",
+      "type": "talk",
+      "title": "Sensitivity to mercury and environmental level of eutrophication in freshwater macroinvertebrates",
+      "venue": "I CICBA"
+    },
+    {
+      "year": 2022,
+      "date": "Oct 2022",
+      "topic": "other",
+      "type": "contribution",
+      "title": "Sensitivity to copper in BMWP macroinvertebrates",
+      "venue": "I CICBA"
+    },
+    {
+      "year": 2021,
+      "date": "2021",
+      "topic": "air",
+      "type": "paper",
+      "title": "Calibration of Low-Cost Sensor for Particulate Matter in an urban area of the Aburrá Valley",
+      "venue": "CASAP 2021, IEEE",
+      "url": "https://doi.org/10.1109/CASAP54985.2021.9703400"
+    },
+    {
+      "year": 2019,
+      "date": "Nov 2019",
+      "topic": "other",
+      "type": "contribution",
+      "title": "Deserción estudiantil UNAL Medellín: análisis con R",
+      "venue": "RDay Medellín"
+    }
   ],
   "timeline": [
     {
-      "period": "2026 – 2028",
+      "period": "2026 – 2029",
       "kind": "edu",
-      "role": {"es": "Maestría en Ingeniería – Recursos Hidráulicos", "en": "MSc in Engineering, Hydraulic Resources"},
+      "role": {
+        "es": "Maestría en Ingeniería – Recursos Hidráulicos",
+        "en": "MSc in Engineering, Hydraulic Resources"
+      },
       "org": "Universidad Nacional de Colombia, Medellín",
-      "bullets": {"es": ["En curso (finalización prevista 2028)."], "en": ["In progress (expected 2028)."]}
+      "bullets": {
+        "es": [
+          "En curso (grado tentativo: 2029)."
+        ],
+        "en": [
+          "In progress (tentative graduation: 2029)."
+        ]
+      }
     },
     {
       "period": "2026",
       "kind": "work",
-      "role": {"es": "Analista Consultor II", "en": "Consultant Analyst II"},
+      "role": {
+        "es": "Analista Consultor II",
+        "en": "Consultant Analyst II"
+      },
       "org": "SIATA · Medellín",
       "bullets": {
-        "es": ["Lideré el sistema operativo de pronóstico estadístico de PM2.5 del Valle de Aburrá (20 estaciones, 72 h, dos ciclos), incluido SARIMAX.", "Operé la red Ciudadanos Científicos: 263 sensores de bajo costo activos, con un pipeline de más de 250 nodos y 25 tareas programadas.", "Entregué feeds JSON/GeoJSON a geoportales públicos y construí dashboards internos de monitoreo.", "Pipeline automático de reportes de calidad del aire (PDF con mapas, ciclos diurnos y semanales).", "Contribución al análisis de fuentes de carbono negro en 3 estaciones."],
-        "en": ["Led the operational statistical PM2.5 forecasting system for the Aburrá Valley (20 stations, 72 h lead time, two cycles), including SARIMAX.", "Operated the Ciudadanos Científicos citizen network: 263 active low-cost sensors, with a pipeline covering 250+ nodes and 25 scheduled jobs.", "Delivered JSON/GeoJSON feeds to public geoportals and built internal monitoring dashboards.", "Automated air quality reporting pipeline (PDF reports with maps, diurnal and weekly cycles).", "Contributed to black carbon source apportionment at 3 stations."]
+        "es": [
+          "Lideré el sistema operativo de pronóstico estadístico de PM2.5 del Valle de Aburrá (20 estaciones, 72 h, dos ciclos), incluido SARIMAX.",
+          "Operé la red Ciudadanos Científicos: 263 sensores de bajo costo activos, con un pipeline de más de 250 nodos y 25 tareas programadas.",
+          "Pipeline automático de reportes de calidad del aire (PDF con mapas, ciclos diurnos y semanales).",
+          "Revisión de la calidad de los datos históricos de la red (2017–2026).",
+          "Contribución al análisis de fuentes de carbono negro en 3 estaciones.",
+          "Integración de los datos de la red con geoportales públicos."
+        ],
+        "en": [
+          "Led the operational statistical PM2.5 forecasting system for the Aburrá Valley (20 stations, 72 h lead time, two cycles), including SARIMAX.",
+          "Operated the Ciudadanos Científicos citizen network: 263 active low-cost sensors, with a pipeline covering 250+ nodes and 25 scheduled jobs.",
+          "Automated air quality reporting pipeline (PDF reports with maps, diurnal and weekly cycles).",
+          "Quality review of the network's historical data (2017–2026).",
+          "Contributed to black carbon source apportionment at 3 stations.",
+          "Integrated the network's data with public geoportals."
+        ]
       }
     },
     {
       "period": "2025 – 2026",
       "kind": "work",
-      "role": {"es": "Asistente de investigación · pronóstico de caudales", "en": "Research Assistant · streamflow forecasting"},
+      "role": {
+        "es": "Asistente de investigación · pronóstico de caudales",
+        "en": "Research Assistant · streamflow forecasting"
+      },
       "org": "Universidad Nacional de Colombia",
       "bullets": {
-        "es": ["Modelos Elastic Net, Random Forest, SVR y redes neuronales para pronóstico diario de caudales en 7 cuencas de embalses, a 0–15 días, para operación de embalses.", "Análisis SHAP para identificar los rezagos más influyentes de caudal y precipitación.", "Mantenimiento de herramientas operativas a escala intraestacional y de largo plazo."],
-        "en": ["Elastic Net, Random Forest, SVR and neural network models for daily streamflow forecasting at 7 reservoir basins, 0–15 days ahead, for reservoir operations.", "SHAP analysis to identify the most influential streamflow and precipitation lags.", "Maintained operational forecasting tools at intraseasonal and long-term scales."]
+        "es": [
+          "Modelos Elastic Net, Random Forest, SVR y redes neuronales para pronóstico diario de caudales en 7 cuencas de embalses, a 0–15 días, para operación de embalses.",
+          "Análisis SHAP para identificar los rezagos más influyentes de caudal y precipitación.",
+          "Mantenimiento de herramientas operativas a escala intraestacional y de largo plazo."
+        ],
+        "en": [
+          "Elastic Net, Random Forest, SVR and neural network models for daily streamflow forecasting at 7 reservoir basins, 0–15 days ahead, for reservoir operations.",
+          "SHAP analysis to identify the most influential streamflow and precipitation lags.",
+          "Maintained operational forecasting tools at intraseasonal and long-term scales."
+        ]
       }
     },
     {
       "period": "2024",
       "kind": "work",
-      "role": {"es": "Asistente de soporte · servicio WRF Polar", "en": "Support Assistant · WRF Polar service"},
+      "role": {
+        "es": "Asistente de soporte · servicio WRF Polar",
+        "en": "Support Assistant · WRF Polar service"
+      },
       "org": "Universidad de Antioquia",
       "bullets": {
-        "es": ["Dashboard operativo en Python (Dash, Plotly) sobre un modelo Polar WRF de dos dominios: perfiles verticales, cortes, Skew-T, series de tiempo y tiempo–altura."],
-        "en": ["Operational Python dashboard (Dash, Plotly) on a two-domain Polar WRF model: vertical profiles, cross-sections, Skew-T, time series and time–height plots."]
+        "es": [
+          "Dashboard operativo en Python (Dash, Plotly) sobre un modelo Polar WRF de dos dominios: perfiles verticales, cortes, Skew-T, series de tiempo y tiempo–altura."
+        ],
+        "en": [
+          "Operational Python dashboard (Dash, Plotly) on a two-domain Polar WRF model: vertical profiles, cross-sections, Skew-T, time series and time–height plots."
+        ]
       }
     },
     {
       "period": "2023 – 2026",
       "kind": "work",
-      "role": {"es": "Asistente Consultor III", "en": "Consultant Assistant III"},
+      "role": {
+        "es": "Asistente Consultor III",
+        "en": "Consultant Assistant III"
+      },
       "org": "SIATA · Medellín",
       "bullets": {
-        "es": ["Puse en operación la versión 2 del pronóstico estadístico de PM2.5, reduciendo la ejecución de ~3 h a menos de 1 h.", "Automaticé la extracción de WRF y CAMS como insumos operativos.", "Mantuve `airquality`, el paquete interno de Python que estandariza los flujos de calidad del aire.", "3 dashboards operativos: mantenimiento, gestión de episodios y ciencia ciudadana.", "Encontré diferencias espaciales en la importancia de predictores de PM2.5: el bcaod550 pesa más en estaciones periféricas (transporte de largo alcance), mientras la historia de PM2.5 sigue relevante en estaciones urbanas hasta 72 h."],
-        "en": ["Put version 2 of the PM2.5 statistical forecasting system into operation, cutting execution time from ~3 h to under 1 h.", "Automated the extraction of WRF and CAMS outputs as operational forecast inputs.", "Maintained `airquality`, the internal Python package that standardizes air quality workflows.", "3 operational dashboards: maintenance, episode management and citizen science.", "Found spatial differences in PM2.5 predictor importance: bcaod550 weighs more at peripheral stations (long-range transport), while PM2.5 history stays relevant at urban stations up to 72 h."]
+        "es": [
+          "Puse en operación la versión 2 del pronóstico estadístico de PM2.5, reduciendo la ejecución de ~3 h a menos de 1 h.",
+          "Automaticé la extracción de WRF y CAMS como insumos operativos.",
+          "Desarrollé dashboards internos de seguimiento: mantenimiento de equipos, gestión de episodios de contaminación y verificación de la calidad de la información de la red Ciudadanos Científicos.",
+          "Mantuve el paquete interno de Python que estandariza los flujos de trabajo de calidad del aire.",
+          "Encontré diferencias espaciales en la importancia de predictores de PM2.5: el AOD de carbono negro pesa más en estaciones periféricas (transporte de largo alcance), mientras la historia de PM2.5 sigue siendo relevante en estaciones urbanas hasta 72 h."
+        ],
+        "en": [
+          "Put version 2 of the PM2.5 statistical forecasting system into operation, cutting execution time from ~3 h to under 1 h.",
+          "Automated the extraction of WRF and CAMS outputs as operational forecast inputs.",
+          "Built internal monitoring dashboards: equipment maintenance, pollution episode management and data quality verification for the Ciudadanos Científicos network.",
+          "Maintained the internal Python package that standardizes air quality workflows.",
+          "Found spatial differences in PM2.5 predictor importance: black carbon AOD weighs more at peripheral stations (long-range transport), while PM2.5 history stays relevant at urban stations up to 72 h."
+        ]
       }
     },
     {
       "period": "2021 – 2023",
       "kind": "work",
-      "role": {"es": "Asistente Consultor II", "en": "Consultant Assistant II"},
+      "role": {
+        "es": "Asistente Consultor II",
+        "en": "Consultant Assistant II"
+      },
       "org": "SIATA · Medellín",
       "bullets": {
-        "es": ["Inicié el pipeline de pronóstico PM2.5 versión 2 y definí su estrategia de datos.", "Automaticé consultas y control de calidad de datos de estaciones hidrometeorológicas.", "2 dashboards operativos en R para las redes hidrometeorológica y meteorológica.", "Calificación automática de calidad de estaciones con Raspberry Pi."],
-        "en": ["Started the version 2 PM2.5 forecasting pipeline and defined its data strategy.", "Automated hydrometeorological station data queries and quality flagging.", "2 operational R dashboards for the hydrometeorological and weather station networks.", "Automated station quality rating with Raspberry Pi."]
+        "es": [
+          "Revisión y control de calidad de los datos de las estaciones meteorológicas e hidrometeorológicas.",
+          "Automaticé consultas, banderas de calidad y la calificación de estaciones (incluido Raspberry Pi).",
+          "Dashboards operativos en R para el seguimiento de las redes hidrometeorológica y meteorológica.",
+          "Inicié el pipeline del pronóstico de PM2.5 versión 2 y definí su estrategia de datos."
+        ],
+        "en": [
+          "Quality review and control of weather and hydrometeorological station data.",
+          "Automated data queries, quality flags and station rating (including Raspberry Pi).",
+          "Operational R dashboards for monitoring the hydrometeorological and weather station networks.",
+          "Started the version 2 PM2.5 forecasting pipeline and defined its data strategy."
+        ]
       }
     },
     {
       "period": "2019 – 2023",
       "kind": "work",
-      "role": {"es": "Asistencias de investigación (pregrado)", "en": "Undergraduate research assistantships"},
+      "role": {
+        "es": "Asistencias de investigación (pregrado)",
+        "en": "Undergraduate research assistantships"
+      },
       "org": "Universidad Nacional de Colombia",
       "bullets": {
-        "es": ["Calibración con ML de sensores de bajo costo de material particulado (2021–2023).", "Monitoreo de contaminación urbana con sensores portátiles, Colciencias (2021).", "Otras: agroecología (2024), contaminación por glifosato (2019), Ecología General (2019)."],
-        "en": ["Machine learning calibration of low-cost particulate matter sensors (2021–2023).", "Monitoring urban air pollution with portable sensors, Colciencias (2021).", "Other: agroecology (2024), glyphosate contamination (2019), General Ecology (2019)."]
+        "es": [
+          "Calibración con ML de sensores de bajo costo de material particulado (2021–2023).",
+          "Monitoreo de contaminación urbana con sensores portátiles, Colciencias (2021).",
+          "Otras: agroecología (2024), contaminación por glifosato (2019), Ecología General (2019)."
+        ],
+        "en": [
+          "Machine learning calibration of low-cost particulate matter sensors (2021–2023).",
+          "Monitoring urban air pollution with portable sensors, Colciencias (2021).",
+          "Other: agroecology (2024), glyphosate contamination (2019), General Ecology (2019)."
+        ]
       }
     },
     {
       "period": "2017 – 2026",
       "kind": "edu",
-      "role": {"es": "Ingeniería Ambiental (promedio 4.4/5.0)", "en": "BSc in Environmental Engineering (GPA 4.4/5.0)"},
+      "role": {
+        "es": "Ingeniería Ambiental (promedio 4.4/5.0)",
+        "en": "BSc in Environmental Engineering (GPA 4.4/5.0)"
+      },
       "org": "Universidad Nacional de Colombia, Medellín",
-      "bullets": {"es": ["Ingeniero ambiental con matrícula profesional en Colombia."], "en": ["Licensed environmental engineer in Colombia."]}
+      "bullets": {
+        "es": [
+          "Ingeniero ambiental con matrícula profesional en Colombia."
+        ],
+        "en": [
+          "Licensed environmental engineer in Colombia."
+        ]
+      }
     },
     {
       "period": "2011 – 2015",
       "kind": "edu",
-      "role": {"es": "Técnico y Tecnólogo (recursos naturales y control ambiental)", "en": "Technician & Technologist (natural resources, environmental control)"},
+      "role": {
+        "es": "Técnico y Tecnólogo (recursos naturales y control ambiental)",
+        "en": "Technician & Technologist (natural resources, environmental control)"
+      },
       "org": "SENA",
-      "bullets": {"es": [], "en": []}
+      "bullets": {
+        "es": [],
+        "en": []
+      }
     }
   ],
   "awards": [
-    {"year": "2026", "text": {"es": "Seleccionado con financiación para el curso internacional de calidad del aire OMM – (CR)2, Santiago de Chile.", "en": "Selected with funding for the WMO – (CR)2 international air quality course, Santiago de Chile."}},
-    {"year": "2025", "text": {"es": "Entre los 15 mejores promedios del programa de pregrado (periodo 2024-2).", "en": "Among the 15 best averages of the undergraduate program (term 2024-2)."}},
-    {"year": "2024", "text": {"es": "AMS Student Travel Allowance, 7th Special Symposium on Tropical Meteorology and Tropical Cyclones.", "en": "AMS Student Travel Allowance, 7th Special Symposium on Tropical Meteorology and Tropical Cyclones."}},
-    {"year": "2022–24", "text": {"es": "Entre los 15 mejores promedios del programa (2022-2, 2023-2 y 2024-1).", "en": "Among the 15 best averages of the program (terms 2022-2, 2023-2 and 2024-1)."}},
-    {"year": "2016", "text": {"es": "Mayor puntaje de admisión, UNAL sede Palmira.", "en": "Highest admission score, UNAL Palmira campus."}}
+    {
+      "year": "2026",
+      "text": {
+        "es": "Seleccionado con financiación para el curso internacional de calidad del aire OMM – (CR)2, Santiago de Chile.",
+        "en": "Selected with funding for the WMO – (CR)2 international air quality course, Santiago de Chile."
+      }
+    },
+    {
+      "year": "2024-2",
+      "text": {
+        "es": "Entre los 15 mejores promedios del programa de pregrado (periodo 2024-2).",
+        "en": "Among the 15 best averages of the undergraduate program (term 2024-2)."
+      }
+    },
+    {
+      "year": "2024-1",
+      "text": {
+        "es": "Entre los 15 mejores promedios del programa de pregrado (periodo 2024-1).",
+        "en": "Among the 15 best averages of the undergraduate program (term 2024-1)."
+      }
+    },
+    {
+      "year": "2024",
+      "text": {
+        "es": "AMS Student Travel Allowance, 7th Special Symposium on Tropical Meteorology and Tropical Cyclones.",
+        "en": "AMS Student Travel Allowance, 7th Special Symposium on Tropical Meteorology and Tropical Cyclones."
+      }
+    },
+    {
+      "year": "2023-2",
+      "text": {
+        "es": "Entre los 15 mejores promedios del programa de pregrado (periodo 2023-2).",
+        "en": "Among the 15 best averages of the undergraduate program (term 2023-2)."
+      }
+    },
+    {
+      "year": "2022-2",
+      "text": {
+        "es": "Entre los 15 mejores promedios del programa de pregrado (periodo 2022-2).",
+        "en": "Among the 15 best averages of the undergraduate program (term 2022-2)."
+      }
+    },
+    {
+      "year": "2016",
+      "text": {
+        "es": "Mayor puntaje de admisión, UNAL sede Palmira.",
+        "en": "Highest admission score, UNAL Palmira campus."
+      }
+    }
   ],
   "featured": [
     {
       "name": "My-4Cast",
-      "kicker": {"es": "Proyecto personal · 2026 – hoy", "en": "Personal project · 2026 – present"},
+      "kicker": {
+        "es": "Proyecto personal · 2026 – hoy",
+        "en": "Personal project · 2026 – present"
+      },
       "text": {
         "es": "Pronóstico multimodelo para Colombia: integra 12 sistemas globales (IA, físicos y satelitales: ECMWF IFS/AIFS, GFS, ICON, GraphCast, Aurora…) hasta 360 h. Cadena automática con GitHub Actions, cubo Zarr incremental, resúmenes P10/P50/P90, mapa web interactivo y una API REST con FastAPI.",
         "en": "Multi-model weather forecasting for Colombia: 12 global systems (AI, physical and satellite-based: ECMWF IFS/AIFS, GFS, ICON, GraphCast, Aurora…) up to 360 h. Automated chain with GitHub Actions, an incremental Zarr cube, P10/P50/P90 summaries, an interactive web map and a FastAPI REST API."
       },
-      "tags": ["Python", "Zarr", "GRIB", "FastAPI", "GitHub Actions"],
-      "links": [{"label": "Web", "url": "https://weather.dnieves.stream"}, {"label": "GitHub", "url": "https://github.com/Duvancho321/My-4Cast"}]
+      "tags": [
+        "Python",
+        "Zarr",
+        "GRIB",
+        "FastAPI",
+        "GitHub Actions"
+      ],
+      "links": [
+        {
+          "label": "Web",
+          "url": "https://weather.dnieves.stream"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Duvancho321/My-4Cast"
+        }
+      ]
     },
     {
       "name": "Tropical Cyclones · Rapid Intensification",
-      "kicker": {"es": "Investigación · 2024 – hoy", "en": "Research · 2024 – present"},
+      "kicker": {
+        "es": "Investigación · 2024 – hoy",
+        "en": "Research · 2024 – present"
+      },
       "text": {
         "es": "Pipeline de análisis: casos SHIPS/IBTrACS, imágenes IR, anillos convectivos, series de convección y análisis espectral.",
         "en": "Analysis pipeline: SHIPS/IBTrACS cases, IR imagery, convective rings, convection time series and spectral analysis."
       },
-      "tags": ["Python", "IR imagery", "SHIPS", "IBTrACS"],
-      "links": [{"label": "GitHub", "url": "https://github.com/Duvancho321/Tropical_cyclones_Rapid_intensification"}]
+      "tags": [
+        "Python",
+        "IR imagery",
+        "SHIPS",
+        "IBTrACS"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Duvancho321/Tropical_cyclones_Rapid_intensification"
+        }
+      ]
     },
     {
       "name": "Web scraping · Fruver Colombia",
-      "kicker": {"es": "Datos · 2024", "en": "Data · 2024"},
+      "kicker": {
+        "es": "Datos · 2024",
+        "en": "Data · 2024"
+      },
       "text": {
         "es": "Scraping con Selenium de precios de frutas y verduras en cinco supermercados colombianos, con manejo de paginación, carga dinámica y banners.",
         "en": "Selenium scraping of fruit and vegetable prices at five Colombian supermarkets, handling pagination, dynamic loading and banners."
       },
-      "tags": ["Python", "Selenium", "pandas"],
-      "links": [{"label": "GitHub", "url": "https://github.com/Duvancho321/Web_Scraping_Fruver_Colombia_2024"}]
+      "tags": [
+        "Python",
+        "Selenium",
+        "pandas"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Duvancho321/Web_Scraping_Fruver_Colombia_2024"
+        }
+      ]
     },
     {
       "name": "ADA-2025S1",
-      "kicker": {"es": "Docencia · 2025", "en": "Teaching · 2025"},
+      "kicker": {
+        "es": "Docencia · 2025",
+        "en": "Teaching · 2025"
+      },
       "text": {
         "es": "Material del curso Análisis de Datos Ambientales (UNAL Medellín): scripts en Python con NetCDF y Zarr, y ejemplos con CHELSA y ERA5. Coautor de los códigos.",
         "en": "Course material for Environmental Data Analysis (UNAL Medellín): Python scripts with NetCDF and Zarr, and examples with CHELSA and ERA5. Co-author of the code."
       },
-      "tags": ["Python", "xarray", "ERA5", "Cartopy"],
-      "links": [{"label": "GitHub", "url": "https://github.com/Duvancho321/ADA-2025S1"}]
+      "tags": [
+        "Python",
+        "xarray",
+        "ERA5",
+        "Cartopy"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Duvancho321/ADA-2025S1"
+        }
+      ]
     }
   ],
   "operational": [
     {
-      "title": {"es": "Pronóstico de PM2.5", "en": "PM2.5 forecasting"},
-      "text": {"es": "Valle de Aburrá · SARIMAX, XGBoost, LightGBM, LSTM con insumos CAMS y WRF.", "en": "Aburrá Valley · SARIMAX, XGBoost, LightGBM, LSTM with CAMS and WRF inputs."}
+      "title": {
+        "es": "Pronóstico de PM2.5",
+        "en": "PM2.5 forecasting"
+      },
+      "text": {
+        "es": "Valle de Aburrá · SARIMAX, XGBoost, LightGBM, LSTM con insumos CAMS y WRF.",
+        "en": "Aburrá Valley · SARIMAX, XGBoost, LightGBM, LSTM with CAMS and WRF inputs."
+      }
     },
     {
-      "title": {"es": "Red de sensores ciudadanos", "en": "Citizen sensor network"},
-      "text": {"es": "Pipeline de datos, dashboards y reportes automáticos para cientos de nodos.", "en": "Data pipeline, dashboards and automated reports for hundreds of nodes."}
+      "title": {
+        "es": "Red de sensores ciudadanos",
+        "en": "Citizen sensor network"
+      },
+      "text": {
+        "es": "Pipeline de datos, dashboards y reportes automáticos para cientos de nodos.",
+        "en": "Data pipeline, dashboards and automated reports for hundreds of nodes."
+      }
     },
     {
-      "title": {"es": "Pronóstico de caudales", "en": "Streamflow forecasting"},
-      "text": {"es": "Herramientas para la operación de embalses (0–15 días e intraestacional).", "en": "Tools for reservoir operations (0–15 days and intraseasonal)."}
+      "title": {
+        "es": "Pronóstico de caudales",
+        "en": "Streamflow forecasting"
+      },
+      "text": {
+        "es": "Herramientas para la operación de embalses (0–15 días e intraestacional).",
+        "en": "Tools for reservoir operations (0–15 days and intraseasonal)."
+      }
     },
     {
-      "title": {"es": "Skills y agentes de IA", "en": "AI skills & agents"},
-      "text": {"es": "Diseño de skills y agentes reutilizables para flujos de investigación y operación. Trabajo privado.", "en": "Design of reusable skills and agents for research and operations workflows. Private work."}
+      "title": {
+        "es": "Skills y agentes de IA",
+        "en": "AI skills & agents"
+      },
+      "text": {
+        "es": "Diseño de skills y agentes reutilizables para flujos de investigación y operación. Trabajo privado.",
+        "en": "Design of reusable skills and agents for research and operations workflows. Private work."
+      }
     }
   ],
   "slides": [
-    {"year": "2025", "items": [
-      {"title": "MJO Preconditioning of Low-Level Static Stability", "url": "https://docs.google.com/presentation/d/e/2PACX-1vRIA4NfLdMBA0HWUXreom1PBgI8k0TE9SF3RkBUOhVmVFW59kiUbnzEZZsfQjUK3-ammIi71BIZTCMb/pub?start=true&loop=true&delayms=60000"},
-      {"title": "Distancia D13 y Similitud S11 (Ecología numérica)", "url": "https://duvancho321.github.io/presentaciones/UNAL/Ecologia_numerica/Expo_DS.html"}
-    ]},
-    {"year": "2024", "items": [
-      {"title": "II Congreso Internacional de Variabilidad y Cambio Climático", "url": "https://duvancho321.github.io/presentaciones/UNAL/CIVCC_DuvanNieves_Final.pdf"}
-    ]},
-    {"year": "2021", "items": [
-      {"title": "SIATA · RStudio, R Markdown", "url": "https://duvancho321.github.io/presentaciones/SIATA/R1.html"},
-      {"title": "SIATA · R Markdown", "url": "https://duvancho321.github.io/presentaciones/SIATA/R2.html"},
-      {"title": "SIATA · Flexdashboard", "url": "https://duvancho321.github.io/presentaciones/SIATA/R3.html"}
-    ]},
-    {"year": "2020", "items": [
-      {"title": "AMET · Básico de R y Python", "url": "https://duvancho321.github.io/presentaciones/AMET/am.html"}
-    ]}
+    {
+      "year": "2025",
+      "items": [
+        {
+          "title": "MJO Preconditioning of Low-Level Static Stability",
+          "url": "https://docs.google.com/presentation/d/e/2PACX-1vRIA4NfLdMBA0HWUXreom1PBgI8k0TE9SF3RkBUOhVmVFW59kiUbnzEZZsfQjUK3-ammIi71BIZTCMb/pub?start=true&loop=true&delayms=60000"
+        },
+        {
+          "title": "Distancia D13 y Similitud S11 (Ecología numérica)",
+          "url": "https://duvancho321.github.io/presentaciones/UNAL/Ecologia_numerica/Expo_DS.html"
+        }
+      ]
+    },
+    {
+      "year": "2024",
+      "items": [
+        {
+          "title": "II Congreso Internacional de Variabilidad y Cambio Climático",
+          "url": "https://duvancho321.github.io/presentaciones/UNAL/CIVCC_DuvanNieves_Final.pdf"
+        }
+      ]
+    },
+    {
+      "year": "2021",
+      "items": [
+        {
+          "title": "SIATA · RStudio, R Markdown",
+          "url": "https://duvancho321.github.io/presentaciones/SIATA/R1.html"
+        },
+        {
+          "title": "SIATA · R Markdown",
+          "url": "https://duvancho321.github.io/presentaciones/SIATA/R2.html"
+        },
+        {
+          "title": "SIATA · Flexdashboard",
+          "url": "https://duvancho321.github.io/presentaciones/SIATA/R3.html"
+        }
+      ]
+    },
+    {
+      "year": "2020",
+      "items": [
+        {
+          "title": "AMET · Básico de R y Python",
+          "url": "https://duvancho321.github.io/presentaciones/AMET/am.html"
+        }
+      ]
+    }
   ],
   "community": [
-    {"es": "Asistente de docencia, UNAL (2025): Análisis de Datos Ambientales y Climatología; sesiones de live-coding y apoyo a materiales y calificación.", "en": "Teaching Assistant, UNAL (2025): Environmental Data Analysis and Climatology; live-coding sessions, course materials and grading support."},
-    {"es": "GECAL (Grupo de Estudios de la Calidad del Aire en Latinoamérica): propuse la iniciativa tras el curso de la OMM y coordino el grupo (2026).", "en": "GECAL (Latin American Air Quality Study Group): proposed the initiative after the WMO course and coordinate it (2026)."},
-    {"es": "Semillero de R de Ciencias Agrarias (2019–2022) y representante estudiantil, UNAL Medellín (2019–2021).", "en": "R Seed Group for Agricultural Sciences (2019–2022) and student representative, UNAL Medellín (2019–2021)."},
-    {"es": "Participación en TidyTuesday y Datos de Miércoles.", "en": "Participation in TidyTuesday and Datos de Miércoles."}
+    {
+      "es": "Asistente de docencia, UNAL (2025): Análisis de Datos Ambientales y Climatología; sesiones de live-coding y apoyo a materiales y calificación.",
+      "en": "Teaching Assistant, UNAL (2025): Environmental Data Analysis and Climatology; live-coding sessions, course materials and grading support."
+    },
+    {
+      "es": "GECAL (Grupo de Estudios de la Calidad del Aire en Latinoamérica): hago parte del grupo que propuso la iniciativa tras el curso de la OMM y apoyo su coordinación (2026).",
+      "en": "GECAL (Latin American Air Quality Study Group): part of the group that proposed the initiative after the WMO course; I support its coordination (2026)."
+    },
+    {
+      "es": "Hago parte del semillero IA en Ciencias Atmosféricas y Oceánicas (Facultad de Minas, UNAL).",
+      "en": "Member of the AI in Atmospheric and Oceanic Sciences study group (Facultad de Minas, UNAL)."
+    },
+    {
+      "es": "Hice parte del semillero Ciencia de Datos con R y Python (2019–2022).",
+      "en": "Member of the Data Science with R and Python study group (2019–2022)."
+    },
+    {
+      "es": "Representante estudiantil, UNAL Medellín (2019–2021).",
+      "en": "Student representative, UNAL Medellín (2019–2021)."
+    },
+    {
+      "es": "Participación en TidyTuesday y Datos de Miércoles.",
+      "en": "Participation in TidyTuesday and Datos de Miércoles."
+    }
   ],
   "communityLinks": [
-    {"label": "TidyTuesday", "url": "https://github.com/Duvancho321/Tidyuesday"},
-    {"label": "Datos de Miércoles", "url": "https://github.com/Duvancho321/Datos_de_miercoles"},
-    {"label": "Material UNAL", "url": "https://duvancho321.github.io/Material-Unal/"},
-    {"label": "Curso R", "url": "https://github.com/Duvancho321/Curso_R"}
+    {
+      "label": "Semillero IA Atmósfera y Océano",
+      "url": "https://carlosdhoyos.github.io/semillero/ia-atmosfera-oceano/"
+    },
+    {
+      "label": "Semillero R y Python",
+      "url": "https://semillerorpy.netlify.app/"
+    },
+    {
+      "label": "TidyTuesday",
+      "url": "https://github.com/Duvancho321/Tidyuesday"
+    },
+    {
+      "label": "Datos de Miércoles",
+      "url": "https://github.com/Duvancho321/Datos_de_miercoles"
+    },
+    {
+      "label": "Material UNAL",
+      "url": "https://duvancho321.github.io/Material-Unal/"
+    },
+    {
+      "label": "Curso R",
+      "url": "https://github.com/Duvancho321/Curso_R"
+    }
   ],
   "skills": [
-    {"area": {"es": "Lenguajes", "en": "Languages"}, "items": ["Python", "R", "SQL", "Bash", "LaTeX"]},
-    {"area": {"es": "Cómputo científico", "en": "Scientific computing"}, "items": ["xarray", "rioxarray", "Dask", "pandas", "NumPy", "SciPy", "GeoPandas"]},
-    {"area": {"es": "Formatos de datos", "en": "Data formats"}, "items": ["GRIB", "netCDF", "Zarr", "HDF5", "Feather", "GeoTIFF"]},
-    {"area": "Machine learning", "items": ["scikit-learn", "XGBoost", "LightGBM", "LSTM", "SARIMAX", "SHAP"]},
-    {"area": {"es": "Datos atmosféricos e hidrológicos", "en": "Atmospheric & hydrological data"}, "items": ["WRF", "GFS", "ECMWF IFS/AIFS", "ICON", "CAMS", "ERA5", "CMIP", "SHIPS", "IBTrACS", "GOES", "Himawari", "GPM"]},
-    {"area": {"es": "Estadística", "en": "Statistics"}, "items": ["Fourier", "Hilbert–Huang", "EOF/PCA", "Teleconexiones", "Extremos"]},
-    {"area": {"es": "Visualización", "en": "Visualization"}, "items": ["Matplotlib", "Plotly", "Cartopy", "Dash", "Shiny", "Flexdashboard", "Leaflet"]},
-    {"area": {"es": "Infraestructura", "en": "Infrastructure"}, "items": ["Linux", "cron", "Git", "GitHub Actions", "FastAPI", "PostgreSQL", "Cloudflare", "Raspberry Pi"]},
-    {"area": "GIS", "items": ["QGIS", "ArcGIS", "GRASS"]},
-    {"area": {"es": "Idiomas", "en": "Languages (spoken)"}, "items": ["Español (nativo)", "English"]}
+    {
+      "area": {
+        "es": "Lenguajes",
+        "en": "Languages"
+      },
+      "items": [
+        "Python",
+        "R",
+        "SQL",
+        "Bash",
+        "LaTeX"
+      ]
+    },
+    {
+      "area": {
+        "es": "Cómputo científico",
+        "en": "Scientific computing"
+      },
+      "items": [
+        "xarray",
+        "rioxarray",
+        "Dask",
+        "pandas",
+        "NumPy",
+        "SciPy",
+        "GeoPandas"
+      ]
+    },
+    {
+      "area": {
+        "es": "Formatos de datos",
+        "en": "Data formats"
+      },
+      "items": [
+        "GRIB",
+        "netCDF",
+        "Zarr",
+        "HDF5",
+        "Feather",
+        "GeoTIFF"
+      ]
+    },
+    {
+      "area": "Machine learning",
+      "items": [
+        "scikit-learn",
+        "XGBoost",
+        "LightGBM",
+        "LSTM",
+        "SARIMAX",
+        "SHAP"
+      ]
+    },
+    {
+      "area": {
+        "es": "Datos atmosféricos e hidrológicos",
+        "en": "Atmospheric & hydrological data"
+      },
+      "items": [
+        "WRF",
+        "GFS",
+        "ECMWF IFS/AIFS",
+        "ICON",
+        "CAMS",
+        "ERA5",
+        "CMIP",
+        "SHIPS",
+        "IBTrACS",
+        "GOES",
+        "Himawari",
+        "GPM"
+      ]
+    },
+    {
+      "area": {
+        "es": "Estadística",
+        "en": "Statistics"
+      },
+      "items": [
+        "Fourier",
+        "Hilbert–Huang",
+        "EOF/PCA",
+        "Teleconexiones",
+        "Extremos"
+      ]
+    },
+    {
+      "area": {
+        "es": "Visualización",
+        "en": "Visualization"
+      },
+      "items": [
+        "Matplotlib",
+        "Plotly",
+        "Cartopy",
+        "Dash",
+        "Shiny",
+        "Flexdashboard",
+        "Leaflet"
+      ]
+    },
+    {
+      "area": {
+        "es": "Infraestructura",
+        "en": "Infrastructure"
+      },
+      "items": [
+        "Linux",
+        "cron",
+        "Git",
+        "GitHub Actions",
+        "FastAPI",
+        "PostgreSQL",
+        "Cloudflare",
+        "Raspberry Pi"
+      ]
+    },
+    {
+      "area": "GIS",
+      "items": [
+        "QGIS",
+        "ArcGIS",
+        "GRASS"
+      ]
+    },
+    {
+      "area": {
+        "es": "Idiomas",
+        "en": "Languages (spoken)"
+      },
+      "items": [
+        "Español (nativo)",
+        "English"
+      ]
+    }
   ]
 }

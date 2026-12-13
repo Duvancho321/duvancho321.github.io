@@ -10,7 +10,7 @@ Portafolio bilingüe (ES/EN) sobre meteorología, machine learning y calidad del
 
 ## Qué incluye
 
-- **Hero** con degradado y un campo de flujo animado que reacciona al cursor (`canvas`; respeta `prefers-reduced-motion`).
+- **Hero** con mapa base y un flujo animado que reacciona al cursor (`canvas`; respeta `prefers-reduced-motion`). Al norte del ecuador las partículas se colorean como temperatura de brillo IR, con ciclones que giran en sentido antihorario; en el ecuador y al sur, como espesor óptico de aerosoles. El viento es sintético (alisios y oestes): es ilustrativo, no datos reales.
 - **Ocho secciones:** perfil, líneas de investigación, publicaciones (filtrables por tema), trayectoria en línea de tiempo, proyectos, slides y charlas, docencia y comunidad, habilidades.
 - **Español / English** y **tema oscuro / claro** con un clic (se recuerdan en el navegador).
 - **Proyectos al día:** un GitHub Action lista cada día los repos públicos y actualiza la cuadrícula.
@@ -20,11 +20,13 @@ Portafolio bilingüe (ES/EN) sobre meteorología, machine learning y calidad del
 ```
 index.html                       Estructura de la página
 css/style.css                    Tema, paleta y componentes
-js/flow.js                       Animación de flujo del hero
+js/flow.js                       Mapa y animación de flujo del hero
 js/main.js                       Render, filtros, idioma y tema
 data/content.json                Todo el contenido (ES/EN): perfil, CV, publicaciones, slides…
 data/projects.json               Repos públicos (lo genera el Action)
 data/exclude.json                Repos que NO deben aparecer en la lista
+data/world.json                  Contornos de países para el mapa del hero
+assets/icons/                    Íconos de las redes enlazadas
 .github/workflows/update-projects.yml   Actualización diaria de proyectos
 assets/preview.png               Imagen de vista previa
 ```
@@ -46,6 +48,10 @@ Abre http://localhost:8000. Hace falta un servidor porque la página carga los J
 ## Privacidad
 
 La página solo muestra información que ya es pública: GitHub, ORCID, LinkedIn y Bluesky. No incluye correo ni datos de contacto personales. La lista automática se limita a repositorios **públicos** que no sean forks, y el trabajo privado aparece solo como capacidad, sin nombres ni enlaces.
+
+## Créditos
+
+Mapa base: [Natural Earth](https://www.naturalearthdata.com/) (dominio público), vía el paquete `world-atlas` (licencia ISC).
 
 ## Despliegue
 

@@ -1,22 +1,22 @@
 (function () {
   var UI = {
     es: {
-      eyebrow: 'Portafolio científico', cta1: 'Investigación', cta2: 'Proyectos', hint: 'Mueve el cursor para agitar el flujo.',
+      eyebrow: 'Del dato al pronóstico', cta1: 'Investigación', cta2: 'Proyectos', hint: 'Mueve el cursor para agitar el flujo.',
       nav: ['Perfil', 'Investigación', 'Publicaciones', 'Trayectoria', 'Proyectos', 'Charlas', 'Comunidad', 'Habilidades'],
       secs: ['Perfil', 'Líneas de investigación', 'Publicaciones y presentaciones', 'Trayectoria', 'Proyectos', 'Slides y charlas', 'Docencia y comunidad', 'Habilidades técnicas'],
-      current: 'En curso', awards: 'Premios y financiación', ops: 'Sistemas operativos y capacidades', all: 'Repositorios públicos',
+      current: 'En curso', awards: 'Distinciones', ops: 'Sistemas operativos y capacidades', all: 'Repositorios públicos',
       all_f: 'Todos', filt: { all: 'Todas', air: 'Calidad del aire', tropical: 'Ciclones tropicales', other: 'Otros' },
       types: { poster: 'Póster', talk: 'Charla', contribution: 'Contribución', abstract: 'Resumen', paper: 'Artículo' },
-      more: 'Ver detalle', foot: 'Hecho a mano · Actualizado dic 2026', updated: 'actualizado', none: 'Sin descripción'
+      more: 'Ver detalle', foot: 'Hecho a mano · Mapa: Natural Earth · Actualizado dic 2026', updated: 'actualizado', none: 'Sin descripción'
     },
     en: {
-      eyebrow: 'Scientific portfolio', cta1: 'Research', cta2: 'Projects', hint: 'Move your cursor to stir the flow.',
+      eyebrow: 'From data to forecast', cta1: 'Research', cta2: 'Projects', hint: 'Move your cursor to stir the flow.',
       nav: ['About', 'Research', 'Publications', 'Career', 'Projects', 'Talks', 'Community', 'Skills'],
       secs: ['About', 'Research interests', 'Publications & presentations', 'Career', 'Projects', 'Slides & talks', 'Teaching & community', 'Technical skills'],
-      current: 'In progress', awards: 'Awards & funding', ops: 'Operational systems & capabilities', all: 'Public repositories',
+      current: 'In progress', awards: 'Distinctions', ops: 'Operational systems & capabilities', all: 'Public repositories',
       all_f: 'All', filt: { all: 'All', air: 'Air quality', tropical: 'Tropical cyclones', other: 'Other' },
       types: { poster: 'Poster', talk: 'Talk', contribution: 'Contribution', abstract: 'Abstract', paper: 'Paper' },
-      more: 'Details', foot: 'Handmade · Updated Dec 2026', updated: 'updated', none: 'No description'
+      more: 'Details', foot: 'Handmade · Map: Natural Earth · Updated Dec 2026', updated: 'updated', none: 'No description'
     }
   };
   var IDS = ['about', 'research', 'publications', 'career', 'projects', 'talks', 'community', 'skills'];
@@ -49,13 +49,13 @@
     });
 
     $('about-body').innerHTML = C.about[lang].map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
-    $('links').innerHTML = C.links.map(function (l) { return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + ' ↗</a>'; }).join('');
+    $('links').innerHTML = C.links.map(function (l) { return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + (l.icon ? '<img src="' + esc(l.icon) + '" alt="" width="20" height="20">' : '') + esc(l.label) + ' ↗</a>'; }).join('');
 
     $('research-body').innerHTML = C.research.map(function (r, i) {
       return '<div class="card"><div class="num">' + String(i + 1).padStart(2, '0') + '</div><h3>' + esc(tr(r.title, lang)) + '</h3><ul>' + r.points[lang].map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
     }).join('');
     $('current').innerHTML = C.current.map(function (c) {
-      return '<div class="card"><div class="kicker">' + esc(u.current) + '</div><h3>' + esc(tr(c.title, lang)) + '</h3><p>' + esc(tr(c.text, lang)) + '</p></div>';
+      return '<div class="card"><div class="kicker">' + esc(u.current) + '</div><h3>' + esc(tr(c.title, lang)) + '</h3><p>' + esc(tr(c.text, lang)) + '</p>' + (c.links ? '<div class="row-links">' + c.links.map(function (l) { return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + ' ↗</a>'; }).join('') + '</div>' : '') + '</div>';
     }).join('');
 
     renderPubs(); renderTimeline();
