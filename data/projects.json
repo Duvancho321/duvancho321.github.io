@@ -1,15 +1,119 @@
 [
-  {"name": "My-4Cast", "description": "Pipeline operativo de pronósticos meteorológicos de alta resolución", "language": "Python", "stars": 0, "pushed": "2026-12-10", "url": "https://github.com/Duvancho321/My-4Cast", "homepage": "https://weather.dnieves.stream"},
-  {"name": "Curso_atmoscol2025", "description": "", "language": "", "stars": 0, "pushed": "2025-11-03", "url": "https://github.com/Duvancho321/Curso_atmoscol2025", "homepage": ""},
-  {"name": "ADA-2025S1", "description": "", "language": "Jupyter Notebook", "stars": 0, "pushed": "2026-11-19", "url": "https://github.com/Duvancho321/ADA-2025S1", "homepage": ""},
-  {"name": "Ecologia_numerica", "description": "", "language": "HTML", "stars": 0, "pushed": "2025-07-09", "url": "https://github.com/Duvancho321/Ecologia_numerica", "homepage": ""},
-  {"name": "Tropical_cyclones_Rapid_intensification", "description": "", "language": "Python", "stars": 0, "pushed": "2025-05-26", "url": "https://github.com/Duvancho321/Tropical_cyclones_Rapid_intensification", "homepage": ""},
-  {"name": "Web_Scraping_Fruver_Colombia_2024", "description": "", "language": "Python", "stars": 0, "pushed": "2024-09-01", "url": "https://github.com/Duvancho321/Web_Scraping_Fruver_Colombia_2024", "homepage": ""},
-  {"name": "lib_estt", "description": "", "language": "HTML", "stars": 0, "pushed": "2020-05-26", "url": "https://github.com/Duvancho321/lib_estt", "homepage": ""},
-  {"name": "Curso_R", "description": "", "language": "R", "stars": 0, "pushed": "2020-08-28", "url": "https://github.com/Duvancho321/Curso_R", "homepage": ""},
-  {"name": "Datos_de_miercoles", "description": "", "language": "", "stars": 0, "pushed": "2020-02-20", "url": "https://github.com/Duvancho321/Datos_de_miercoles", "homepage": ""},
-  {"name": "Tidyuesday", "description": "", "language": "R", "stars": 4, "pushed": "2020-02-11", "url": "https://github.com/Duvancho321/Tidyuesday", "homepage": ""},
-  {"name": "Material-Unal", "description": "Contenido de Cursos", "language": "HTML", "stars": 0, "pushed": "2019-10-24", "url": "https://github.com/Duvancho321/Material-Unal", "homepage": "https://duvancho321.github.io/Material-Unal/"},
-  {"name": "Semillero", "description": "Actividades del semillero de R de Ciencias Agrarias", "language": "HTML", "stars": 0, "pushed": "2019-08-11", "url": "https://github.com/Duvancho321/Semillero", "homepage": "https://unal-semilleror-facca.github.io/"},
-  {"name": "EcologiaGeneral", "description": "Página de Ecología General", "language": "JavaScript", "stars": 0, "pushed": "2019-06-15", "url": "https://github.com/Duvancho321/EcologiaGeneral", "homepage": "https://duvancho321.github.io/EcologiaGeneral/"}
+  {
+    "name": "My-4Cast",
+    "description": "Pipeline operativo de pronosticos meteorologicos de alta resolucion (WeatherNext 3)",
+    "language": "Python",
+    "stars": 0,
+    "pushed": "2026-12-10",
+    "url": "https://github.com/Duvancho321/My-4Cast",
+    "homepage": ""
+  },
+  {
+    "name": "ADA-2025S1",
+    "description": "",
+    "language": "Jupyter Notebook",
+    "stars": 0,
+    "pushed": "2026-11-19",
+    "url": "https://github.com/Duvancho321/ADA-2025S1",
+    "homepage": ""
+  },
+  {
+    "name": "Curso_atmoscol2025",
+    "description": "",
+    "language": "",
+    "stars": 0,
+    "pushed": "2025-11-03",
+    "url": "https://github.com/Duvancho321/Curso_atmoscol2025",
+    "homepage": ""
+  },
+  {
+    "name": "Ecologia_numerica",
+    "description": "",
+    "language": "HTML",
+    "stars": 0,
+    "pushed": "2025-07-09",
+    "url": "https://github.com/Duvancho321/Ecologia_numerica",
+    "homepage": ""
+  },
+  {
+    "name": "Tropical_cyclones_Rapid_intensification",
+    "description": "",
+    "language": "Python",
+    "stars": 0,
+    "pushed": "2025-05-26",
+    "url": "https://github.com/Duvancho321/Tropical_cyclones_Rapid_intensification",
+    "homepage": ""
+  },
+  {
+    "name": "Web_Scraping_Fruver_Colombia_2024",
+    "description": "",
+    "language": "Python",
+    "stars": 0,
+    "pushed": "2024-09-01",
+    "url": "https://github.com/Duvancho321/Web_Scraping_Fruver_Colombia_2024",
+    "homepage": ""
+  },
+  {
+    "name": "Curso_R",
+    "description": "",
+    "language": "R",
+    "stars": 0,
+    "pushed": "2020-08-28",
+    "url": "https://github.com/Duvancho321/Curso_R",
+    "homepage": ""
+  },
+  {
+    "name": "lib_estt",
+    "description": "",
+    "language": "HTML",
+    "stars": 0,
+    "pushed": "2020-05-26",
+    "url": "https://github.com/Duvancho321/lib_estt",
+    "homepage": ""
+  },
+  {
+    "name": "Datos_de_miercoles",
+    "description": "",
+    "language": "",
+    "stars": 0,
+    "pushed": "2020-02-20",
+    "url": "https://github.com/Duvancho321/Datos_de_miercoles",
+    "homepage": ""
+  },
+  {
+    "name": "Tidyuesday",
+    "description": "",
+    "language": "R",
+    "stars": 4,
+    "pushed": "2020-02-11",
+    "url": "https://github.com/Duvancho321/Tidyuesday",
+    "homepage": ""
+  },
+  {
+    "name": "Material-Unal",
+    "description": "Contenido de Cursos",
+    "language": "HTML",
+    "stars": 0,
+    "pushed": "2019-10-24",
+    "url": "https://github.com/Duvancho321/Material-Unal",
+    "homepage": ""
+  },
+  {
+    "name": "Semillero",
+    "description": "Actividades del semillero de R de Ciencias Agrarias",
+    "language": "HTML",
+    "stars": 0,
+    "pushed": "2019-08-11",
+    "url": "https://github.com/Duvancho321/Semillero",
+    "homepage": "https://unal-semilleror-facca.github.io/"
+  },
+  {
+    "name": "EcologiaGeneral",
+    "description": "Pagina de Ecología General",
+    "language": "JavaScript",
+    "stars": 0,
+    "pushed": "2019-06-15",
+    "url": "https://github.com/Duvancho321/EcologiaGeneral",
+    "homepage": ""
+  }
 ]
