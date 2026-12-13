@@ -1,22 +1,22 @@
 (function () {
   var UI = {
     es: {
-      eyebrow: 'Del dato al pronóstico', cta1: 'Investigación', cta2: 'Proyectos', hint: 'Mueve el cursor para agitar el flujo.',
+      eyebrow: 'Hola, soy', cta1: 'Investigación', cta2: 'Proyectos', hint: 'Mueve el cursor para agitar el flujo.',
       nav: ['Perfil', 'Investigación', 'Publicaciones', 'Trayectoria', 'Proyectos', 'Charlas', 'Comunidad', 'Habilidades'],
       secs: ['Perfil', 'Líneas de investigación', 'Publicaciones y presentaciones', 'Trayectoria', 'Proyectos', 'Slides y charlas', 'Docencia y comunidad', 'Habilidades técnicas'],
       current: 'En curso', awards: 'Distinciones', ops: 'Sistemas operativos y capacidades', all: 'Repositorios públicos',
       all_f: 'Todos', filt: { all: 'Todas', air: 'Calidad del aire', tropical: 'Ciclones tropicales', other: 'Otros' },
       types: { poster: 'Póster', talk: 'Charla', contribution: 'Contribución', abstract: 'Resumen', paper: 'Artículo' },
-      more: 'Ver detalle', foot: 'Hecho a mano · Mapa: Natural Earth · Actualizado dic 2026', updated: 'actualizado', none: 'Sin descripción'
+      more: 'Ver detalle', foot: 'Mapa: Natural Earth · Actualizado dic 2026', updated: 'actualizado', none: 'Sin descripción'
     },
     en: {
-      eyebrow: 'From data to forecast', cta1: 'Research', cta2: 'Projects', hint: 'Move your cursor to stir the flow.',
+      eyebrow: "Hi, I'm", cta1: 'Research', cta2: 'Projects', hint: 'Move your cursor to stir the flow.',
       nav: ['About', 'Research', 'Publications', 'Career', 'Projects', 'Talks', 'Community', 'Skills'],
       secs: ['About', 'Research interests', 'Publications & presentations', 'Career', 'Projects', 'Slides & talks', 'Teaching & community', 'Technical skills'],
       current: 'In progress', awards: 'Distinctions', ops: 'Operational systems & capabilities', all: 'Public repositories',
       all_f: 'All', filt: { all: 'All', air: 'Air quality', tropical: 'Tropical cyclones', other: 'Other' },
       types: { poster: 'Poster', talk: 'Talk', contribution: 'Contribution', abstract: 'Abstract', paper: 'Paper' },
-      more: 'Details', foot: 'Handmade · Map: Natural Earth · Updated Dec 2026', updated: 'updated', none: 'No description'
+      more: 'Details', foot: 'Map: Natural Earth · Updated Dec 2026', updated: 'updated', none: 'No description'
     }
   };
   var IDS = ['about', 'research', 'publications', 'career', 'projects', 'talks', 'community', 'skills'];

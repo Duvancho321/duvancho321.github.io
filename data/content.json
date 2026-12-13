@@ -7,14 +7,14 @@
   "roles": {
     "es": [
       "Ciclones tropicales",
-      "IA para ciencias atmosféricas",
-      "Calidad del aire en valles andinos",
+      "Machine learning y deep learning",
+      "Calidad del aire en terreno complejo",
       "Hidrometeorología"
     ],
     "en": [
       "Tropical cyclones",
-      "AI for atmospheric sciences",
-      "Air quality in Andean valleys",
+      "Machine learning & deep learning",
+      "Air quality in complex terrain",
       "Hydrometeorology"
     ]
   },
@@ -459,6 +459,13 @@
   ],
   "awards": [
     {
+      "year": "2026-2",
+      "text": {
+        "es": "BEDA, Facultad de Minas: apoyo al Área Curricular de Medio Ambiente y Desarrollo (ACMA).",
+        "en": "BEDA, Facultad de Minas: support to the Environment and Development Curricular Area (ACMA)."
+      }
+    },
+    {
       "year": "2026",
       "text": {
         "es": "Seleccionado con financiación para el curso internacional de calidad del aire OMM – (CR)2, Santiago de Chile.",
@@ -702,6 +709,10 @@
     {
       "es": "Asistente de docencia, UNAL (2025): Análisis de Datos Ambientales y Climatología; sesiones de live-coding y apoyo a materiales y calificación.",
       "en": "Teaching Assistant, UNAL (2025): Environmental Data Analysis and Climatology; live-coding sessions, course materials and grading support."
+    },
+    {
+      "es": "Apoyo al Área Curricular de Medio Ambiente y Desarrollo (ACMA), Facultad de Minas (2026-2).",
+      "en": "Support to the Environment and Development Curricular Area (ACMA), Facultad de Minas (2026-2)."
     },
     {
       "es": "GECAL (Grupo de Estudios de la Calidad del Aire en Latinoamérica): hago parte del grupo que propuso la iniciativa tras el curso de la OMM y apoyo su coordinación (2026).",
