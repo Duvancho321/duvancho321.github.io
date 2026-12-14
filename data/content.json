@@ -7,13 +7,13 @@
   "roles": {
     "es": [
       "Ciclones tropicales",
-      "Machine learning y deep learning",
+      "Aprendizaje automático",
       "Calidad del aire",
       "Hidrometeorología"
     ],
     "en": [
       "Tropical cyclones",
-      "Machine learning & deep learning",
+      "Machine learning",
       "Air quality",
       "Hydrometeorology"
     ]
