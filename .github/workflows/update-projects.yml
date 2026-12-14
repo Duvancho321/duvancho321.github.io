@@ -20,13 +20,15 @@ jobs:
         run: |
           # users/<name>/repos returns public repositories only.
           # Forks and anything in data/exclude.json are dropped.
+          # data/homepages.json fills in a site link when the repo's Website field is empty.
           gh api --paginate "users/Duvancho321/repos?type=owner&per_page=100" \
-            | jq -s --slurpfile ex data/exclude.json '
+            | jq -s --slurpfile ex data/exclude.json --slurpfile hp data/homepages.json '
                 add
                 | map(select(.private == false and .fork == false and (.name as $n | ($ex[0] | index($n)) == null)))
                 | map({name, description: (.description // ""), language: (.language // ""),
                        stars: .stargazers_count, pushed: .pushed_at[0:10],
-                       url: .html_url, homepage: (.homepage // "")})
+                       url: .html_url,
+                       homepage: (if (.homepage // "") != "" then .homepage else ($hp[0][.name] // "") end)})
                 | sort_by(.pushed) | reverse' > data/projects.json
 
       - name: Commit if changed
