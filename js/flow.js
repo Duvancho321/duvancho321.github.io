@@ -10,7 +10,7 @@
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Ventana geográfica (equirectangular, tipo "cover")
-  var VIEW = window.__VIEW || { lon0: -135, lon1: 120, lat0: -62, lat1: 70 };
+  var VIEW = window.__VIEW || { lon0: -125, lon1: 130, lat0: -62, lat1: 70 };
   var W, H, dpr, s, ox, oy, world = null, parts = [], t = 0, raf;
   var mouse = { x: -9999, y: -9999, vx: 0, vy: 0 };
 
@@ -61,7 +61,7 @@
     if (lon < -178 || lon > -76) return 0;
     var f = Math.max(0, Math.min(1, (lon + 178) / 98));          // 0 al oeste, 1 junto a la costa
     var c = Math.exp(-Math.pow((lat + 1 + 2 * f) / (1.6 + 4.5 * f), 2));
-    var coast = Math.exp(-Math.pow((lon + 79 + 0.12 * (lat + 10)) / 3.5, 2)) * (lat < 0 && lat > -18 ? 1 : 0);
+    var coast = Math.exp(-Math.pow((lon + 79 + 0.12 * (lat + 10)) / 3.5, 2)) * Math.exp(-Math.pow((lat + 8) / 6.5, 2));
     var edge = Math.min(1, (lon + 178) / 18, (-76 - lon) / 3);
     return Math.max(c, coast * 0.9) * edge;
   }
@@ -106,7 +106,7 @@
     world.borders.forEach(function (l) { path(mctx, l, false); });
     mctx.strokeStyle = 'rgba(185,205,240,0.40)'; mctx.lineWidth = 0.75; mctx.stroke();
     // lengua fría: halo suave (rejilla de 0.5° escalada con suavizado)
-    var gw = 208, gh = 48, off = document.createElement('canvas');
+    var gw = 208, gh = 64, off = document.createElement('canvas');
     off.width = gw; off.height = gh;
     var oc = off.getContext('2d'), img = oc.createImageData(gw, gh);
     for (var j = 0; j < gh; j++) for (var i = 0; i < gw; i++) {
@@ -114,7 +114,7 @@
       img.data[o] = 56; img.data[o + 1] = 175; img.data[o + 2] = 250; img.data[o + 3] = 255 * 0.26 * k;
     }
     oc.putImageData(img, 0, 0);
-    var g0 = toPx(-180, 8), g1 = toPx(-76, -16);
+    var g0 = toPx(-180, 8), g1 = toPx(-76, -24);
     mctx.imageSmoothingEnabled = true;
     mctx.drawImage(off, g0[0], g0[1], g1[0] - g0[0], g1[1] - g0[1]);
     // ecuador y trópicos
