@@ -10,7 +10,7 @@
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Ventana geográfica (equirectangular, tipo "cover")
-  var VIEW = window.__VIEW || { lon0: -147.5, lon1: 107.5, lat0: -62, lat1: 70 };
+  var VIEW = window.__VIEW || { lon0: -135, lon1: 120, lat0: -62, lat1: 70 };
   var W, H, dpr, s, ox, oy, world = null, parts = [], t = 0, raf;
   var mouse = { x: -9999, y: -9999, vx: 0, vy: 0 };
 
@@ -78,6 +78,7 @@
     var sw = W / (VIEW.lon1 - VIEW.lon0), sh = H / (VIEW.lat1 - VIEW.lat0);
     s = Math.max(sw, sh);                       // cubrir el hero sin deformar
     ox = (W - (VIEW.lon1 - VIEW.lon0) * s) / 2;
+    if (W < H) ox = W / 2 - (-72 - VIEW.lon0) * s;   // celular: centrar en Suramérica y la lengua fría
     oy = (H - (VIEW.lat1 - VIEW.lat0) * s) / 2;
     drawMap();
     var n = Math.min(1100, Math.floor((W * H) / 1700));

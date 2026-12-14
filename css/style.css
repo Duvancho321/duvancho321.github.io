@@ -44,6 +44,9 @@ section{padding:84px 0 12px}
 .hero h1{font-size:clamp(44px,8vw,92px);line-height:1;margin:0;letter-spacing:-2px}
 .tagline{font-size:clamp(16px,2.2vw,22px);max-width:640px;margin:14px 0 20px;opacity:.95}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+#h-roles{display:grid;grid-template-columns:repeat(2,max-content);justify-content:start}
+#h-roles .chip{text-align:center}
+@media (max-width:420px){#h-roles{grid-template-columns:repeat(2,minmax(0,max-content));gap:6px}#h-roles .chip{font-size:12.5px;padding:5px 10px}}
 .chip{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.28);padding:5px 14px;border-radius:99px;font-size:14px;backdrop-filter:blur(4px)}
 .btn{display:inline-block;padding:11px 22px;border-radius:12px;font-weight:700;margin:0 10px 10px 0;font-size:15px}
 .btn:hover{text-decoration:none;transform:translateY(-1px)}
