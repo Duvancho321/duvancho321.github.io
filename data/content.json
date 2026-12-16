@@ -737,6 +737,10 @@
   ],
   "communityLinks": [
     {
+      "label": "GECAL",
+      "url": "https://gecal26.github.io/es/"
+    },
+    {
       "label": "Semillero IA Atmósfera y Océano",
       "url": "https://carlosdhoyos.github.io/semillero/ia-atmosfera-oceano/"
     },
